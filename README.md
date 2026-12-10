@@ -7,8 +7,15 @@ AeroLab оқу аэродинамикалық стендінің құжатта�
 | Документ / Құжат | Формат | Скачать / Жүктеу |
 |---|---|---|
 | Руководство по эксплуатации / Пайдалану жөніндегі нұсқаулық | PDF, 12 стр. | [AeroLab_operating_manual_RU_KK.pdf](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_operating_manual_RU_KK.pdf) |
-| Руководство пользователя / Пайдаланушы нұсқаулығы | PDF, 36 стр. | [AeroLab_user_manual_RU_KK.pdf](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_user_manual_RU_KK.pdf) |
+| Руководство пользователя / Пайдаланушы нұсқаулығы | PDF, 38 стр. | [AeroLab_user_manual_RU_KK.pdf](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_user_manual_RU_KK.pdf) |
 | Лабораторные работы / Зертханалық жұмыстар | PDF, 58 стр. | [AeroLab_labs_RU_KK.pdf](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_labs_RU_KK.pdf) |
 | Лабораторные работы / Зертханалық жұмыстар | Word (DOCX) | [AeroLab_labs_RU_KK.docx](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_labs_RU_KK.docx) |
 
-Документы соответствуют программе AeroLab 1.0 и прошивке блока от 07.12.2026.
+## Программа и прошивка / Бағдарлама және микробағдарлама
+
+| Файл | Что это | Скачать |
+|---|---|---|
+| Программа для ПК (Windows) | Распакуйте архив и запустите AeroLab\AeroLab.exe; внутри также документы и прошивка | [AeroLab_client.zip](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_client.zip) |
+| Прошивка блока | В программе: «Диагностика» → «Обновить прошивку блока…» (вентилятор остановлен) | [aerolab_firmware.bin](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/aerolab_firmware.bin) |
+
+Документы, программа и прошивка — выпуск от 10.12.2026.
