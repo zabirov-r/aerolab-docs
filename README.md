@@ -18,4 +18,8 @@ AeroLab оқу аэродинамикалық стендінің құжатта�
 | Программа для ПК (Windows) | Распакуйте архив и запустите AeroLab\AeroLab.exe; внутри также документы и прошивка | [AeroLab_client.zip](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/AeroLab_client.zip) |
 | Прошивка блока | В программе: «Диагностика» → «Обновить прошивку блока…» (вентилятор остановлен) | [aerolab_firmware.bin](https://github.com/zabirov-r/aerolab-docs/releases/latest/download/aerolab_firmware.bin) |
 
+## Модели и чертежи / Модельдер мен сызбалар
+
+Крылья (включая предкрылок и закрылок), тела, конфузоры и переходы в STL; файлы для резки DXF: канал, диффузор, опоры, поворотные платформы, крышки и заглушки — в папке [models](models).
+
 Документы, программа и прошивка — выпуск от 10.12.2026.
